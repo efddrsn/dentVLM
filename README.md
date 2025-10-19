@@ -28,15 +28,16 @@ This repository is structured to facilitate easy navigation and understanding of
 
 ## 2. Quick Start
 
-### Clone the Repository
+### Clone the Repository (Minimal Version for Testing)
 ```bash
-# Install Git LFS first (if not already installed)
-git lfs install
-
-# Clone the repository
+# Clone the minimal repository (code only, ~5MB)
 git clone https://github.com/efddrsn/dentVLM.git
 cd dentVLM
+
+# For full dataset with images, see TESTING_SETUP.md
 ```
+
+> **Note**: This is a **minimal version** for testing. Large files (images, models) are excluded. See `TESTING_SETUP.md` for details.
 
 ## 3. Environment Setup
 

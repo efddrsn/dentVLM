@@ -67,7 +67,8 @@ answer/
 # Jupyter Notebook
 .ipynb_checkpoints
 
-# Large data files that should use LFS
+# Large data files - exclude from testing version
+data/imgs/
 *.jpg
 *.jpeg
 *.png
@@ -77,3 +78,6 @@ answer/
 *.mp4
 *.avi
 *.mov
+
+# Exclude large packages for testing
+packages/
